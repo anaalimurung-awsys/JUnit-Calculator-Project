@@ -11,4 +11,8 @@ public class Calculator {
 
         return dividend / divisor;
     }
+
+    public int integerSubtraction(int minuend, int subtrahend) {
+        return minuend - subtrahend;
+    }
 }
