@@ -19,6 +19,7 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;
 
+@Order (2)
 @TestMethodOrder (MethodOrderer.OrderAnnotation.class)
 public class CalculatorTest {
 
