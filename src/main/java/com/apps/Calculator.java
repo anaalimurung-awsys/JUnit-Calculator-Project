@@ -1,0 +1,14 @@
+package com.apps;
+
+public class Calculator {
+    public int integerDivision(int dividend, int divisor){
+        
+        if(divisor == 0) {
+            throw new ArithmeticException(
+                "Division by 0 is not allowed"
+            );
+        }
+
+        return dividend / divisor;
+    }
+}
